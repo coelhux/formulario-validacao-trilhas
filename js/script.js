@@ -58,3 +58,12 @@ function validarNascimento(nascimento) {
     
     return data <= new Date();
 }
+
+// mensagem de erro 
+function mostrarErro(id, mensagem) {
+    const campo = document.getElementById(id);
+    const erro = document.getElementById("erro-" + id);
+
+    erro.textContent = mensagem;
+    campo.classList.toggle("campo-invalido", mensagem !== "");
+}
