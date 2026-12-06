@@ -6,15 +6,15 @@ Desafio 02: formulário com validação, feito em dupla
 
 ## Nomes que serão usados no HTML (para o JavaScript)
 
-CAMPO               ID DO CAMPO             ID DA MENSAGEM DE ERRO 
-
-Nome completo       nome                    --
-Data de Nascimento  nascimento              erro-nascimento
-CPF                 cpf                     erro-cpf
-Sexo                sexo                    -
-E-mail              email                   erro-email
-Telefone            telefone                erro-telefone
-Termos              termos                  --
+| Campo              | id do campo  | id da mensagem de erro |
+|--------------------|--------------|------------------------|
+| Nome completo      | nome         | -                      |
+| Data de nascimento | nascimento   | erro-nascimento        |
+| CPF                | cpf          | erro-cpf               |
+| Sexo               | sexo         | -                      |
+| E-mail             | email        | erro-email             |
+| Telefone           | telefone     | erro-telefone          |
+| Termos             | termos       | -                      |
 
 ## CLasses CSS para os erros
 
