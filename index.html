@@ -7,18 +7,19 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
     <main class="container">
 
-        <h1> Formulário de Inscrição </h1>
+        <h1>Formulário de inscrição</h1>
         <p class="descricao">
-            Preencha o formulário abaixo para se inscrever no Programa Trilhas. 
+            Preencha os dados abaixo para fazer sua inscrição no Programa Trilhas. 
         </p>
 
-        <form id="formulario-inscricao" novalitade>
+        <form id="formulario-inscricao" novalidate>
 
-            <h2> Informações do Participante </h2>
+            <h2>Informações do participante</h2>
 
-            <!-- Nome do Candidato -->
+            <!-- Nome do Participante -->
             <div class="campo">
                 <label for="nome">Nome completo</label>
                 <input type="text" id="nome" name="nome">
@@ -73,8 +74,12 @@
                 <a href="#">Política de Privacidade</a>.
                 </label>
             </div>
-
             
+            <!-- Botões -->
+            <div class="botoes">
+                <button type="button" class="botao botao-secundario">Cancelar</button>
+                <button type="submit" class="botao botao-principal">Fazer inscrição</button>
+            </div>  
 
         </form>
 
