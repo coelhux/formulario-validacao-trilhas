@@ -1,1 +1,39 @@
 /* Estilos para o formulário de inscrição*/
+/* ========== CORES (guia de estilos do próprio desing no Figma) ========== */
+:root {
+    /* Brand */
+    --brand-laranja-claro: #f67841;
+    --brand-laranja: #f3541c;
+    --brand-laranja-escuro: #e43a12;
+    --brand-azul: #2135a6;
+
+    /* Text */
+    --text-primary: #292524;
+    --text-secondary: #57534e;
+    --text-tertiary: #8f8881;
+    --text-highlight: #e43a12;
+
+    /* Surface */
+    --surface-primary: #ffffff;
+    --surface-secondary: #fee7d6;
+    --surface-disabled: #e7e5e4;
+
+    /* Stroke (bordas) */
+    --stroke-default: #d6d3d1;
+    --stroke-highlight: #f3541c;
+
+    /* Semantic */
+    --semantic-error: #dc2626;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: var(--surface-primary);
+    color: var(--text-primary);
+}
