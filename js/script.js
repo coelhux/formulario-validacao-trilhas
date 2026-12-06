@@ -1,5 +1,4 @@
-/* Validações do formulário *//* Validações do formulário */
-
+/* Validações do formulário */
 
 // validaçao do telefone
 function validarTelefone(telefone) {
@@ -13,4 +12,49 @@ function validarEmail(email) {
     const valor = email.trim();
 
     return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(valor);
+}
+
+// validaçao do cpf  
+function validarCPF(cpf) {
+    cpf = cpf.replace(/[.\s-]/g, "");
+    if (!/^\d{11}$/.test(cpf)) {
+        return false;
+    }
+    if (/^(\d)\1{10}$/.test(cpf)) {
+        return false;
+    }
+    for (let t = 9; t <= 10; t++) {
+        let soma = 0;
+        for (let i = 0; i < t; i++) {
+            soma += Number(cpf[i]) * (t + 1 - i);
+        }
+        const digito = ((soma * 10) % 11) % 10;
+
+        if (digito !== Number(cpf[t])) {
+            return false;
+        }
+    }
+
+    return true;
+}
+
+// validaçao da data 
+function validarNascimento(nascimento) {
+    nascimento = nascimento.trim();
+    if (!/^\d{2}\/\d{2}\/\d{4}$/.test(nascimento)) {
+        return false;
+    }
+
+    const [dia, mes, ano] = nascimento.split("/").map(Number);
+    const data = new Date(ano, mes - 1, dia);
+
+    if (
+        data.getDate() !== dia ||
+        data.getMonth() !== mes - 1 ||
+        data.getFullYear() !== ano
+    ) {
+        return false;
+    }
+    
+    return data <= new Date();
 }
