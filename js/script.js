@@ -67,3 +67,15 @@ function mostrarErro(id, mensagem) {
     erro.textContent = mensagem;
     campo.classList.toggle("campo-invalido", mensagem !== "");
 }
+
+// validaçao dos termos
+function validarTermos() {
+    const termos = document.getElementById("termos");
+
+    if (!termos.checked) {
+        alert("Você precisa aceitar os termos e a política de privacidade");
+        return false;
+    }
+
+    return true;
+}
