@@ -16,6 +16,8 @@ Desafio 02: formulário com validação, feito em dupla
 | Telefone           | telefone     | erro-telefone          |
 | Termos             | termos       | -                      |
 
+O formulario tem o id 'formulario-inscricao' 
+
 ## CLasses CSS para os erros
 
 - 'campo-invalido': para adicionar no campo quando o valor estiver incorreto/errado (borda vermelha)
