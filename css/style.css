@@ -210,3 +210,49 @@ h2 {
 .termos a:hover {
     text-decoration: underline;
 }
+
+.botoes {
+    display: flex;
+    justify-content: flex-end;
+    gap: 16px;
+    margin-top: 64px;
+}
+
+.botao {
+    height: 52px;
+    padding: 0 32px;
+
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 500;
+
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.botao:focus-visible {
+    outline: 2px solid var(--stroke-highlight);
+    outline-offset: 2px;
+}
+
+.botao-principal {
+    background-color: var(--brand-laranja-escuro);
+    color: var(--surface-primary);
+    border: 1px solid var(--brand-laranja-escuro);
+}
+
+.botao-principal:hover {
+    background-color: var(--brand-laranja);
+    border-color: var(--brand-laranja);
+}
+
+.botao-secundario {
+    background-color: var(--surface-primary);
+    color: var(--text-highlight);
+    border: 1px solid var(--brand-laranja-escuro);
+}
+
+.botao-secundario:hover {
+    background-color: var(--surface-secondary);
+}
