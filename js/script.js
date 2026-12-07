@@ -79,3 +79,36 @@ function validarTermos() {
 
     return true;
 }
+
+// conexao com o formulario
+const form = document.querySelector("form");
+
+const campos = [
+    { id: "telefone", validar: validarTelefone, erro: "Insira um telefone válido" },
+    { id: "email", validar: validarEmail, erro: "Insira um e-mail válido" },
+    { id: "cpf", validar: validarCPF, erro: "Insira um CPF válido" },
+    { id: "nascimento", validar: validarNascimento, erro: "Insira uma data válida" }
+];
+
+function validarCampo(campo) {
+    const input = document.getElementById(campo.id);
+    const valido = campo.validar(input.value);
+    mostrarErro(campo.id, valido ? "" : campo.erro);
+
+    return valido;
+}
+
+campos.forEach(campo => {
+    document.getElementById(campo.id)
+        .addEventListener("input", () => validarCampo(campo));
+});
+
+form.addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const resultados = campos.map(validarCampo);
+
+    if (resultados.every(Boolean) && validarTermos()) {
+        alert("Inscrição realizada!");
+    }
+});
