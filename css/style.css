@@ -129,3 +129,16 @@ h2 {
     outline: none;
     border-color: var(--stroke-highlight);
 }
+
+.campo select {
+    appearance: none;
+    -webkit-appearance: none;
+
+    background-image: url("../img/seta-baixo.svg");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+    background-size: 12px;
+
+    padding-right: 44px;
+    cursor: pointer;
+}
