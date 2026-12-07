@@ -157,3 +157,56 @@ h2 {
     border-color: var(--semantic-error);
     box-shadow: 0 0 0 1px var(--semantic-error);
 }
+
+.termos {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-top: 32px;
+}
+
+.termos input {
+    appearance: none;
+    -webkit-appearance: none;
+
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    margin-top: 3px;
+
+    background-color: var(--surface-primary);
+    border: 1px solid var(--stroke-default);
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.termos input:checked {
+    background-color: var(--brand-laranja-escuro);
+    border-color: var(--brand-laranja-escuro);
+    background-image: url("../img/check.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 12px;
+}
+
+.termos input:focus-visible {
+    outline: 2px solid var(--stroke-highlight);
+    outline-offset: 2px;
+}
+
+.termos label {
+    font-size: 16px;
+    line-height: 160%;
+    color: var(--text-secondary);
+    cursor: pointer;
+}
+
+.termos a {
+    color: var(--text-highlight);
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.termos a:hover {
+    text-decoration: underline;
+}
