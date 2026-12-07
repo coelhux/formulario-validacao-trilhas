@@ -37,3 +37,37 @@ body {
     background-color: var(--surface-primary);
     color: var(--text-primary);
 }
+
+body {
+    display: flex;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    padding: 56px 52px;;
+}
+
+.painel {
+    width: 50%;
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    background-color: var(--brand-azul);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 64px;
+}
+
+.painel-ilustracao {
+    width: 70%;
+    max-width: 400px;
+}
+
+.painel-logo {
+    width: 180px;
+}
