@@ -45,8 +45,8 @@ body {
 }
 
 .container {
-    width: 100%;
-    padding: 56px 52px;;
+    width: 50%;
+    padding: 72px;
 }
 
 .painel {
@@ -71,3 +71,27 @@ body {
 .painel-logo {
     width: 180px;
 }
+
+h1 {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 120%;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+}
+
+.descricao {
+    font-size: 16px;
+    line-height: 150%;
+    color: var(--text-secondary);
+    margin-bottom: 56px;
+}
+
+h2 {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 120%;
+    color: var(--text-primary);
+    margin-bottom: 24px;
+}
+
