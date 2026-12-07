@@ -37,15 +37,14 @@ function validarCPF(cpf) {
 
     return true;
 }
-
-// validaçao da data 
+ 
+// validaçao da data
 function validarNascimento(nascimento) {
-    nascimento = nascimento.trim();
-    if (!/^\d{2}\/\d{2}\/\d{4}$/.test(nascimento)) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(nascimento)) {
         return false;
     }
 
-    const [dia, mes, ano] = nascimento.split("/").map(Number);
+    const [ano, mes, dia] = nascimento.split("-").map(Number);
     const data = new Date(ano, mes - 1, dia);
 
     if (
@@ -55,7 +54,7 @@ function validarNascimento(nascimento) {
     ) {
         return false;
     }
-    
+
     return data <= new Date();
 }
 
@@ -81,7 +80,7 @@ function validarTermos() {
 }
 
 // conexao com o formulario
-const form = document.querySelector("form");
+const form = document.querySelector("formulario-inscricao");
 
 const campos = [
     { id: "telefone", validar: validarTelefone, erro: "Insira um telefone válido" },
