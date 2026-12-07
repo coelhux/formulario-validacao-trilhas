@@ -142,3 +142,18 @@ h2 {
     padding-right: 44px;
     cursor: pointer;
 }
+
+.mensagem-erro {
+    font-size: 14px;
+    color: var(--semantic-error);
+    margin-top: 6px;
+}
+
+.mensagem-erro:empty {
+    display: none;
+}
+
+.campo input.campo-invalido {
+    border-color: var(--semantic-error);
+    box-shadow: 0 0 0 1px var(--semantic-error);
+}
