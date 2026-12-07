@@ -80,7 +80,7 @@ function validarTermos() {
 }
 
 // conexao com o formulario
-const form = document.querySelector("formulario-inscricao");
+const form = document.getElementById("formulario-inscricao");
 
 const campos = [
     { id: "telefone", validar: validarTelefone, erro: "Insira um telefone válido" },
